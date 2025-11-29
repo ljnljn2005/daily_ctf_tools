@@ -1,0 +1,8 @@
+{
+    "name": "CTF RSA Tools",
+    "description": "CTF中常用的RSA工具集合",
+    "author": "Unknown",
+    "version": "1.0",
+    "entry_point": "main.py",
+    "parameters": []
+}
